@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#0b5d3b">
+  <title>中日本ビリヤード協会 選手ランキング（デモ）</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar" id="topbar">
+    <a class="brand" href="#/ranking" id="brand">
+      <span class="ball" aria-hidden="true">9</span>
+      <span class="brand-text">
+        <span class="brand-sub">中日本ビリヤード協会（デモ）</span>
+        <span class="brand-main" id="brand-main">選手ランキング</span>
+      </span>
+    </a>
+    <label class="mode-switch">
+      <span>管理モード</span>
+      <input type="checkbox" id="mode-toggle" role="switch">
+      <span class="track"><span class="thumb"></span></span>
+    </label>
+  </header>
+  <div class="demo-note">デモ版・表示しているデータはすべて架空です</div>
+
+  <main id="app" class="container"></main>
+
+  <nav class="tabbar" id="tabbar"></nav>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <div class="modal-backdrop" id="modal" hidden></div>
+
+  <script src="js/seed.js"></script>
+  <script src="js/ranking.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
